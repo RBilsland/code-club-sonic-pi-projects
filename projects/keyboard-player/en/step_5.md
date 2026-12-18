@@ -19,7 +19,7 @@ Delete the code under the comments. Type in this journey, which uses four of the
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
+line_number_start: 1
 ---
 play chord(:C4, :major)
 sleep 1

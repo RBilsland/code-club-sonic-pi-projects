@@ -25,8 +25,8 @@ Add a `use_synth` line above your list. Try `:piano`, `:pluck`, `:hollow`, `:pre
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
-line_highlights: 4
+line_number_start: 1
+line_highlights: 1
 ---
 use_synth :piano
 chords = [chord(:C4, :major), chord(:G3, :major), chord(:A3, :minor), chord(:F3, :major)]
@@ -40,8 +40,8 @@ Add `release:` after the chord to make each one ring for longer:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 7
-line_highlights: 7
+line_number_start: 4
+line_highlights: 4
 ---
   play chords.tick, release: 1.5
 --- /code ---
@@ -54,8 +54,8 @@ Store the chord in a variable, then play it twice with shorter sleeps:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 6
-line_highlights: 7-11
+line_number_start: 3
+line_highlights: 4-8
 ---
 8.times do
   this_chord = chords.tick
@@ -74,8 +74,8 @@ Play the notes of each chord one after another instead of all at once. Musicians
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 6
-line_highlights: 7-8
+line_number_start: 3
+line_highlights: 4-5
 ---
 8.times do
   play_pattern_timed chords.tick, [0.25]

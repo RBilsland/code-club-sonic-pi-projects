@@ -19,7 +19,7 @@ Click on the empty line under the comments. Type in the three main drums of a dr
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
+line_number_start: 1
 ---
 sample :bd_haus
 sleep 1

@@ -19,8 +19,8 @@ Add a `sleep` and a second note under `play 60`:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
-line_highlights: 5-6
+line_number_start: 1
+line_highlights: 2-3
 ---
 play 60
 sleep 0.5
@@ -51,8 +51,8 @@ Change `61` to `60 + 1`:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
-line_highlights: 6
+line_number_start: 1
+line_highlights: 3
 ---
 play 60
 sleep 0.5
@@ -77,8 +77,8 @@ Add two more small steps, so the notes climb up one semitone at a time:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
-line_highlights: 7-10
+line_number_start: 1
+line_highlights: 4-7
 ---
 play 60
 sleep 0.5

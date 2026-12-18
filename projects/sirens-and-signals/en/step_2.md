@@ -29,7 +29,7 @@ Click on the empty line under the comments. Type this code to check everything w
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
+line_number_start: 1
 ---
 play 60
 --- /code ---

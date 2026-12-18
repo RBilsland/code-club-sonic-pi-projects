@@ -19,7 +19,7 @@ Delete the code under the comments. Type in this jingle:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
+line_number_start: 1
 ---
 start = 60
 play start
@@ -49,8 +49,8 @@ Change the number in the box. Try `start = 50`, then `start = 70`.
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
-line_highlights: 4
+line_number_start: 1
+line_highlights: 1
 ---
 start = 50
 --- /code ---

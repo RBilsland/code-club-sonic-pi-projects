@@ -19,7 +19,7 @@ Delete the code under the comments. Make the kick drum play a steady beat:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
+line_number_start: 1
 ---
 8.times do
   sample :bd_haus
@@ -49,8 +49,8 @@ Add `use_bpm` at the top to choose how fast the beats go:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
-line_highlights: 4
+line_number_start: 1
+line_highlights: 1
 ---
 use_bpm 120
 8.times do

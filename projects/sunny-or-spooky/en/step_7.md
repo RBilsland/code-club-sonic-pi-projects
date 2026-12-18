@@ -19,7 +19,7 @@ Delete the code under the comments. Type in this sunny random tune:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
+line_number_start: 1
 ---
 use_synth :pluck
 notes = scale(:C4, :major)
@@ -56,8 +56,8 @@ Change one word: `:major` to `:minor`. Change the synth to `:hollow` and the sta
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
-line_highlights: 4-5
+line_number_start: 1
+line_highlights: 1-2
 ---
 use_synth :hollow
 notes = scale(:C3, :minor)

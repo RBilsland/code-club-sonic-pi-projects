@@ -19,7 +19,7 @@ Delete the code under the comments. Type in a beat that counts in threes:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
+line_number_start: 1
 ---
 use_bpm 90
 

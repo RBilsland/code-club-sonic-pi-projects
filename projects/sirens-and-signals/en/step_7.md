@@ -21,8 +21,8 @@ Under your siren, add a short pause and a level up jingle that jumps up quickly:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 11
-line_highlights: 12-21
+line_number_start: 8
+line_highlights: 9-18
 ---
 end
 sleep 1
@@ -55,8 +55,8 @@ Add a pause and a game over jingle that creeps down in small steps. The last `sl
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 21
-line_highlights: 22-32
+line_number_start: 18
+line_highlights: 19-29
 ---
 play start + 12
 sleep 1.5

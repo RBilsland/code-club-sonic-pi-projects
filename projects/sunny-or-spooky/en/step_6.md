@@ -19,8 +19,8 @@ Replace your two lists with `scale`:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
-line_highlights: 4, 6
+line_number_start: 1
+line_highlights: 1, 3
 ---
 play_pattern_timed scale(:C4, :major), [0.25]
 sleep 1

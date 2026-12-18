@@ -19,7 +19,7 @@ Delete the code under the comments. Type in a jump of 12:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
+line_number_start: 1
 ---
 play 60
 sleep 0.5

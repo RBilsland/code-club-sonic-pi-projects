@@ -21,7 +21,7 @@ Delete the code under the comments. Type in a `live_loop` for the hi-hat:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
+line_number_start: 1
 ---
 use_bpm 100
 
@@ -53,8 +53,8 @@ Under the hi-hat loop, add a loop for the kick drum and a loop for the snare:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 9
-line_highlights: 10-19
+line_number_start: 6
+line_highlights: 7-16
 ---
 end
 

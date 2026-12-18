@@ -19,8 +19,8 @@ Change `play 60` to this line:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
-line_highlights: 4
+line_number_start: 1
+line_highlights: 1
 ---
 play_pattern_timed [60, 62, 64, 65, 67], [0.25]
 --- /code ---

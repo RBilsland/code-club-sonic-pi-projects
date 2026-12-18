@@ -23,8 +23,8 @@ Change `play 60` to play a list of three notes:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
-line_highlights: 4
+line_number_start: 1
+line_highlights: 1
 ---
 play [60, 64, 67]
 --- /code ---
@@ -51,8 +51,8 @@ Make a spooky stack. Use **+ 3** (a bit sad) instead of **+ 4**. Add a pause bet
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
-line_highlights: 5-6
+line_number_start: 1
+line_highlights: 2-3
 ---
 play [60, 64, 67]
 sleep 1

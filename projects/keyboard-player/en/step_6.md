@@ -19,7 +19,7 @@ Put your four chords into a list called `chords`. Use your own journey, not this
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
+line_number_start: 1
 ---
 chords = [chord(:C4, :major), chord(:G3, :major), chord(:A3, :minor), chord(:F3, :major)]
 --- /code ---
@@ -36,8 +36,8 @@ Under the list, add a loop that plays the next chord each time round:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
-line_highlights: 5-8
+line_number_start: 1
+line_highlights: 2-5
 ---
 chords = [chord(:C4, :major), chord(:G3, :major), chord(:A3, :minor), chord(:F3, :major)]
 8.times do

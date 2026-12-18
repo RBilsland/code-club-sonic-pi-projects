@@ -21,7 +21,7 @@ Delete the code under the comments. Type in this drum grid for a rock beat:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
+line_number_start: 1
 ---
 use_bpm 100
 

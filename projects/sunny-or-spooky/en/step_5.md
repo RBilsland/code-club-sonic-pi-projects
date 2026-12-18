@@ -51,8 +51,8 @@ Add a pause and the spooky ladder under the sunny one:
 ---
 language: sonic-pi
 line_numbers: true
-line_number_start: 4
-line_highlights: 5-6
+line_number_start: 1
+line_highlights: 2-3
 ---
 play_pattern_timed [60, 62, 64, 65, 67, 69, 71, 72], [0.25]
 sleep 1
