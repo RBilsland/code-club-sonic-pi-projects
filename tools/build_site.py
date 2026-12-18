@@ -22,9 +22,7 @@ STAGE_COLOURS = {"Explore": "#0faeb0", "Design": "#f2a541", "Invent": "#e8197b"}
 
 def main():
     path = yaml.safe_load((ROOT / "path.yml").read_text(encoding="utf-8"))
-    if SITE.exists():
-        shutil.rmtree(SITE)
-    SITE.mkdir()
+    SITE.mkdir(exist_ok=True)
 
     cards = []
     for i, p in enumerate(path["projects"], 1):
@@ -35,7 +33,7 @@ def main():
             build_project(folder, out, home_href="../index.html", badge=f'{p["stage"]} project {i} of {len(path["projects"])}')
             images = folder / "en" / "images"
             if images.exists():
-                shutil.copytree(images, SITE / p["folder"] / "en" / "images")
+                shutil.copytree(images, SITE / p["folder"] / "en" / "images", dirs_exist_ok=True)
             print(f"Built {p['folder']}")
         colour = STAGE_COLOURS.get(p["stage"], "#5f6368")
         link_open = f'<a class="card" href="{p["folder"]}/index.html">' if ready else '<div class="card soon">'

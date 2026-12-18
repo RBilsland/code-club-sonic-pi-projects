@@ -13,7 +13,9 @@ Time to make your first sound. One line of code is all it takes to wake up the r
 
 --- task ---
 
-Open the [Sonic Pi web editor](https://sonic-pi.net/code.html){:target="_blank"} in a new tab.
+Open the [Sonic Pi editor for this project](https://sonic-pi.net/code.html#code=2AAA1AQAwlTrgleDgCfwMOE2vzB5ebcwcn-Q-JB9x7SwA1abTr8tqZUekBg){:target="_blank"} in a new tab.
+
+It opens with two grey lines at the top. These are **comments**: notes for people reading the code. Sonic Pi ignores them.
 
 Put on your headphones, or turn on your speakers.
 
@@ -21,7 +23,7 @@ Put on your headphones, or turn on your speakers.
 
 --- task ---
 
-Type this line of code into the editor:
+Click on the empty line under the comments. Type this line of code:
 
 --- code ---
 ---

@@ -27,6 +27,10 @@ Project 1 of 6 in the **Start a Band** path: a browser-based Sonic Pi path for C
 - Test every step in Chrome, Edge, Firefox and Safari, including on a tablet.
 - Set `listed: true` in `meta.yml` once tested.
 
-No starter project is needed: learners begin with an empty editor at https://sonic-pi.net/code.html.
+No starter project is needed. Step 2 links to a Sonic Pi share link that opens a clean buffer with two comment lines:
+
+https://sonic-pi.net/code.html#code=2AAA1AQAwlTrgleDgCfwMOE2vzB5ebcwcn-Q-JB9x7SwA1abTr8tqZUekBg
+
+Always link learners to a share link like this, never to plain https://sonic-pi.net/code.html. Sonic Pi saves buffers in the browser, so a plain link reopens whatever was there last, such as the finished demo from step 1. A share link always opens its own code, in an empty buffer if needed.
 
 To preview, run `python3 tools/build_site.py` from the repository folder and open `site/sound-check/index.html`.
