@@ -2,28 +2,88 @@
 title: Start a Band
 description: Build a band one member at a time and make music with code in Sonic Pi. Free, in your web browser, with nothing to install.
 audience: Code Club, ages 9 to 13
+
+educators:
+  heading: For teachers and club leaders
+  intro: >-
+    Each project teaches real music theory without calling it theory. Children hear and play
+    each idea in code first, using plain language such as "the sunny ladder" for the major
+    scale. The proper musical term appears afterwards in a short key term box, once the idea
+    already makes sense. The projects build on each other, so they work best in order.
+  notes:
+    - No musical experience is needed, for children or for the adults running the session.
+    - Each project takes about an hour and runs in a web browser on a computer, tablet or phone.
+    - Note numbers make the maths visible, so the projects also practise addition and subtraction, patterns and sequences.
+
 projects:
   - folder: sound-check
     title: Sound Check
     stage: Explore
     blurb: Wake up the robot singer with high notes, low notes and its first song.
+    music:
+      - Pitch, and the link between higher numbers and higher notes
+      - Note names A to G, with octave numbers (C4 is middle C)
+      - MIDI note numbers (C4 = 60)
+      - Octaves, and sharps and flats
+      - Melody as a sequence of pitches and durations, using a familiar tune
+    coding:
+      - Sequence, symbols and numbers, synths
   - folder: sirens-and-signals
     title: Sirens and Signals
     stage: Explore
     blurb: Make alarms, sirens and jingles by jumping between notes.
+    music:
+      - Semitones and chromatic movement, and how they build tension
+      - Intervals measured in semitones, including the minor third, major third, tritone, perfect fifth and octave
+      - The character of different intervals
+      - Transposition, keeping the shape of a melody
+      - Melodic contour and mood (rising arpeggio versus falling chromatic line)
+    coding:
+      - Arithmetic, variables, loops
   - folder: sunny-or-spooky
     title: Sunny or Spooky?
     stage: Explore
     blurb: Give the singer happy tunes and scary tunes.
+    music:
+      - Tones and semitones as the building blocks of scales
+      - The major scale (T T S T T T S) and the natural minor scale (T S T T S T T)
+      - Comparing C major and C minor, where the 3rd, 6th and 7th are lowered
+      - Scales on different starting notes
+      - Composing within a scale; pentatonic, blues and whole tone scales as extensions
+    coding:
+      - Lists, functions that return lists, random choice, random seeds
   - folder: keyboard-player
     title: Keyboard Player
     stage: Design
     blurb: Add chords under the tune and choose your own order.
+    music:
+      - Triads (root, 3rd and 5th), and major versus minor triads
+      - The diatonic chords of C major (I, ii, iii, IV, V, vi)
+      - Chord progressions, including I, V, vi, IV
+      - Tonic and dominant, and how endings feel finished or unfinished (cadences)
+      - Accompaniment textures (block, sustained, repeated and broken chords); seventh chords as an extension
+    coding:
+      - Lists of lists, stepping through a list, options, nested loops
   - folder: drummer-wanted
     title: Drummer Wanted
     stage: Design
     blurb: Design a beat and set the speed for your style.
+    music:
+      - Pulse and beat
+      - Tempo, measured in beats per minute
+      - Note durations (whole, half, quarter and eighth notes)
+      - Time signatures, comparing 4/4 and 3/4
+      - Rhythm patterns and the roles of kick, snare and hi-hat
+    coding:
+      - Samples, tempo, repeating patterns, live loops
   - folder: the-big-gig
     title: The Big Gig
     stage: Invent
     blurb: Put the whole band on stage and change the music live.
+    music:
+      - Combining melody, harmony and rhythm
+      - Texture and layering parts
+      - Song structure (intro, verse, chorus, ending)
+      - Performing, and improvising live
+    coding:
+      - Several live loops at once, synchronising, effects
