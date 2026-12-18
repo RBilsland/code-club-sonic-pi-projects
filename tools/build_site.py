@@ -23,6 +23,9 @@ STAGE_COLOURS = {"Explore": "#0faeb0", "Design": "#f2a541", "Invent": "#e8197b"}
 def main():
     path = yaml.safe_load((ROOT / "path.yml").read_text(encoding="utf-8"))
     SITE.mkdir(exist_ok=True)
+    headers = ROOT / "assets" / "headers"
+    if headers.exists():
+        shutil.copytree(headers, SITE / "assets" / "headers", dirs_exist_ok=True)
 
     cards = []
     for i, p in enumerate(path["projects"], 1):
@@ -30,7 +33,10 @@ def main():
         ready = (folder / "en" / "meta.yml").exists()
         if ready:
             out = SITE / p["folder"] / "index.html"
-            build_project(folder, out, home_href="../index.html", badge=f'{p["stage"]} project {i} of {len(path["projects"])}')
+            hero = headers / f'{p["folder"]}.png'
+            build_project(folder, out, home_href="../index.html", badge=f'{p["stage"]} project {i} of {len(path["projects"])}',
+                          hero=f'../assets/headers/{p["folder"]}.png' if hero.exists() else None,
+                          hero_alt=p.get("header_alt", ""))
             images = folder / "en" / "images"
             if images.exists():
                 shutil.copytree(images, SITE / p["folder"] / "en" / "images", dirs_exist_ok=True)
@@ -48,6 +54,8 @@ def main():
     page = page.replace("{{EDUCATORS}}", educators_section(path))
     page = page.replace("{{DESC}}", html.escape(path["description"]))
     page = page.replace("{{AUDIENCE}}", html.escape(path.get("audience", "")))
+    home_hero = ROOT / "assets" / "headers" / "home.png"
+    page = page.replace("{{HERO}}", f'<div class="hero"><img src="assets/headers/home.png" alt="{html.escape(path.get("header_alt", ""))}"></div>' if home_hero.exists() else "")
     page = page.replace("{{CARDS}}", "".join(cards))
     (SITE / "index.html").write_text(page, encoding="utf-8")
     (SITE / ".nojekyll").write_text("", encoding="utf-8")
@@ -92,7 +100,8 @@ HOME = """<!DOCTYPE html>
 :root{--ink:#1d1d1f;--muted:#5f6368;--line:#e3e6ea}
 *{box-sizing:border-box}
 body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#f6f8fa}
-header{background:#1d1d1f;color:#fff;padding:48px 24px}
+.hero img{display:block;width:100%;height:clamp(160px,26vw,340px);object-fit:cover}
+header{background:#1d1d1f;color:#fff;padding:32px 24px 40px}
 header div{max-width:1100px;margin:0 auto}
 header h1{margin:0;font-size:clamp(2rem,5vw,3rem);line-height:1.05}
 header p{margin:12px 0 0;max-width:60ch;color:#d6d6d6;font-size:1.1rem}
@@ -118,7 +127,7 @@ a.card:hover{border-color:#0faeb0;box-shadow:0 4px 14px rgba(0,0,0,.06)}
 footer{max-width:1100px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:.9rem;line-height:1.8}
 footer a{color:#0faeb0}
 </style></head><body>
-<header><div><h1>{{TITLE}}</h1><p>{{DESC}}</p><span class="aud">{{AUDIENCE}}</span></div></header>
+{{HERO}}<header><div><h1>{{TITLE}}</h1><p>{{DESC}}</p><span class="aud">{{AUDIENCE}}</span></div></header>
 <main><p class="how">Six projects. The first three guide you step by step, the next two let you make your own choices, and the last one is yours to invent.</p>
 <div class="grid">{{CARDS}}</div>
 {{EDUCATORS}}</main>

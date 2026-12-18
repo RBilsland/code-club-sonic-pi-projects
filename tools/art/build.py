@@ -1,7 +1,7 @@
 import os
 from PIL import Image
 from kit import *
-from banners import BANNERS
+from banners import BANNERS, HEADERS
 from steps import STEPS
 
 OUT = "out"
@@ -51,4 +51,8 @@ for i, proj in enumerate(ORDER):
     for name, (src, rings) in SHOT[proj].items():
         crop = None if name == "sound-check-finished.png" else (0, 0, 540, 300)
         shot(src, rings, f"{d}/{name}", crop); count += 1
+hd = os.path.join(OUT, "assets", "headers")
+os.makedirs(hd, exist_ok=True)
+for name, f in HEADERS.items():
+    s, c = canvas(1600, 400); f(c, 1600, 400); save(s, f"{hd}/{name}.png"); count += 1
 print("images:", count)

@@ -109,7 +109,7 @@ def render_question(path, qnum):
     return "\n".join(out)
 
 
-def build_project(project_dir, out_html, home_href=None, badge="Preview"):
+def build_project(project_dir, out_html, home_href=None, badge="Preview", hero=None, hero_alt=""):
     """Render one project folder (containing en/) into a single HTML page."""
     en = Path(project_dir) / "en"
     meta = yaml.safe_load((en / "meta.yml").read_text(encoding="utf-8"))
@@ -140,6 +140,8 @@ def build_project(project_dir, out_html, home_href=None, badge="Preview"):
     page = TEMPLATE.replace("{{TITLE}}", html.escape(meta["title"]))
     page = page.replace("{{DESC}}", html.escape(str(meta.get("description", "")).strip()))
     page = page.replace("{{HOME}}", home).replace("{{BADGE}}", html.escape(badge))
+    hero_html = f'<div class="hero"><img src="{hero}" alt="{html.escape(hero_alt)}"></div>' if hero else ""
+    page = page.replace("{{HERO}}", hero_html)
     page = page.replace("{{NAV}}", nav).replace("{{SECTIONS}}", sections)
     Path(out_html).parent.mkdir(parents=True, exist_ok=True)
     Path(out_html).write_text(page, encoding="utf-8")
@@ -154,6 +156,7 @@ TEMPLATE = """<!DOCTYPE html>
 :root{--teal:#0faeb0;--ink:#1d1d1f;--muted:#5f6368;--line:#e3e6ea;--bg:#f6f8fa}
 *{box-sizing:border-box}
 body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+.hero img{display:block;width:100%;height:clamp(140px,22vw,280px);object-fit:cover}
 header{background:#fff;border-bottom:1px solid var(--line);padding:16px 24px}
 header h1{margin:0;font-size:1.4rem}header p{margin:4px 0 0;color:var(--muted)}
 .home{display:inline-block;margin-bottom:6px;color:var(--teal);text-decoration:none;font-size:.9rem}
@@ -192,7 +195,7 @@ button{font:inherit;background:var(--teal);color:#fff;border:0;border-radius:6px
 .pager button[disabled]{opacity:.35;cursor:default}
 @media (max-width:760px){.wrap{flex-direction:column}nav{flex:none}nav ol{position:static}main{padding:18px}}
 </style></head><body>
-<header>{{HOME}}<h1>{{TITLE}}<span class="badge">{{BADGE}}</span></h1><p>{{DESC}}</p></header>
+{{HERO}}<header>{{HOME}}<h1>{{TITLE}}<span class="badge">{{BADGE}}</span></h1><p>{{DESC}}</p></header>
 <div class="wrap"><nav><ol>{{NAV}}</ol></nav>
 <main>{{SECTIONS}}
 <div class="pager"><button id="prev">Previous</button><button id="next">Next step</button></div></main></div>

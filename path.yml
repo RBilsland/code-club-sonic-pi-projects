@@ -2,6 +2,7 @@
 title: Start a Band
 description: Build a band one member at a time and make music with code in Sonic Pi. Free, in your web browser, with nothing to install.
 audience: Code Club, ages 9 to 13
+header_alt: The robot band on stage, with a singer, a drummer and a keyboard player above a row of piano keys.
 
 educators:
   heading: For teachers and club leaders
@@ -17,6 +18,7 @@ educators:
 
 projects:
   - folder: sound-check
+    header_alt: The robot singer on a spotlit stage at night, singing into a microphone.
     title: Sound Check
     stage: Explore
     blurb: Wake up the robot singer with high notes, low notes and its first song.
@@ -29,6 +31,7 @@ projects:
     coding:
       - Sequence, symbols and numbers, synths
   - folder: sirens-and-signals
+    header_alt: An orange robot shouting into a red megaphone, with zigzag sound waves coming out.
     title: Sirens and Signals
     stage: Explore
     blurb: Make alarms, sirens and jingles by jumping between notes.
@@ -41,6 +44,7 @@ projects:
     coding:
       - Arithmetic, variables, loops
   - folder: sunny-or-spooky
+    header_alt: The robot singer standing between a sunny day and a spooky moonlit night.
     title: Sunny or Spooky?
     stage: Explore
     blurb: Give the singer happy tunes and scary tunes.
@@ -53,6 +57,7 @@ projects:
     coding:
       - Lists, functions that return lists, random choice, random seeds
   - folder: keyboard-player
+    header_alt: A pink robot playing a keyboard on a stand.
     title: Keyboard Player
     stage: Design
     blurb: Add chords under the tune and choose your own order.
@@ -65,6 +70,7 @@ projects:
     coding:
       - Lists of lists, stepping through a list, options, nested loops
   - folder: drummer-wanted
+    header_alt: A green robot drummer behind a drum kit, drumsticks in the air.
     title: Drummer Wanted
     stage: Design
     blurb: Design a beat and set the speed for your style.
@@ -78,6 +84,7 @@ projects:
     coding:
       - Samples, tempo, live loops, live coding, patterns as strings with if
   - folder: the-big-gig
+    header_alt: The whole robot band playing on stage under coloured spotlights, with an audience in front.
     title: The Big Gig
     stage: Invent
     blurb: Put the whole band on stage and change the music live.

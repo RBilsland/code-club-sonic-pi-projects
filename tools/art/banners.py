@@ -152,3 +152,38 @@ BANNERS = {
     "drummer-wanted": drummer,
     "the-big-gig": big_gig,
 }
+
+
+def home(ctx, W, H):
+    """Main page header: the whole robot band on a bright stage with a keyboard strip along the bottom."""
+    s = _scale(W, H)
+    bg(ctx, W, H, TEAL)
+    for i in range(0, int(W) + 1, int(70 * s)):
+        circle(ctx, i, H * 0.42, 26 * s, fill="#26b8ba", stroke=None)
+    floor = H * 0.8
+    poly(ctx, [(0, floor), (W, floor), (W, H), (0, H)], fill=INK, stroke=None)
+    keyboard(ctx, 0, floor + 6 * s, W, H - floor - 6 * s, start=36, octaves=int(W / (90 * s)) // 7 + 2,
+             extra_c=False, lw=2 * s)
+    cx = W / 2
+    # drummer at the back centre
+    drum_kit(ctx, cx, floor, 0.8 * s)
+    hd = robot(ctx, cx + 8 * s, floor - 160 * s, 0.72 * s, body=GREEN, mouth="grin", eyes="happy",
+               arms=(150, 150), legs=False, antenna=ORANGE)
+    for (hx, hy), ang in zip(hd, (-120, -60)):
+        drumsticks(ctx, hx, hy, ang, 46 * s)
+    # singer left
+    hs = robot(ctx, cx - 230 * s, floor - 72 * s, 0.85 * s, body=YELLOW, mouth="open", eyes="happy",
+               arms=(140, 30), antenna=PINK)
+    mic(ctx, hs[0][0] + 6 * s, hs[0][1] - 12 * s, 0.85 * s, angle=20)
+    # keyboard player right
+    robot(ctx, cx + 240 * s, floor - 100 * s, 0.8 * s, body=PINK, mouth="smile", eyes="happy", arms=(40, 40),
+          antenna=TEAL)
+    keyboard_stand(ctx, cx + 240 * s, floor - 92 * s, 150 * s)
+    # notes across the sky
+    rng = [(0.06, 0.3, YELLOW, False), (0.16, 0.18, WHITE, True), (0.28, 0.32, PINK, False),
+           (0.72, 0.25, YELLOW, True), (0.84, 0.35, WHITE, False), (0.94, 0.16, PINK, False)]
+    for x, y, c, dbl in rng:
+        note_glyph(ctx, x * W, y * H, 1.1 * s, c, double=dbl)
+
+
+HEADERS = dict(BANNERS, home=home)
