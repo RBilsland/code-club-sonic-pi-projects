@@ -33,6 +33,5 @@ Project 5 of 6 in the **Start a Band** path: a browser-based Sonic Pi path for C
 Always send learners to a share link, never to plain https://sonic-pi.net/code.html, so they land on a clean buffer. If you change one of the example files, make a new link with **Save and Share > Copy link** and replace it in step 1 (and step 9 for the rock beat).
 
 ## Before publishing
-- Create the images listed in `en/images/IMAGES-TO-CREATE.md`.
 - Test every step in Chrome, Edge, Firefox and Safari, including on a tablet.
 - Set `listed: true` in `meta.yml` once tested.

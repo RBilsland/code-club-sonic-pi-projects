@@ -1,4 +1,6 @@
-# Images to create
+# Images
+
+All of these images have been created. The drawings and annotated screenshots are made by `tools/art/` in this repository: see `tools/art/README.md` to change or redraw them.
 
 | Filename | Used in | Description |
 |---|---|---|
@@ -12,4 +14,4 @@
 | sunny-random-hat.png | step_7.md | A robot pulling note cards out of a hat; every card is a note from the sunny ladder. |
 | keyboard-player-banner.png | step_10.md | Preview of the next project: a robot keyboard player pressing three keys at once. |
 
-Take screenshots from the live web editor at https://sonic-pi.net/code.html so that button names and layout match what learners see.
+Screenshots were taken from the live web editor at https://sonic-pi.net/code.html in December 2026. If the editor changes, retake them so that button names and layout match what learners see.

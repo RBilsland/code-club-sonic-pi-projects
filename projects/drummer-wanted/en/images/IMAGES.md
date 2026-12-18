@@ -1,4 +1,6 @@
-# Images to create
+# Images
+
+All of these images have been created. The drawings and annotated screenshots are made by `tools/art/` in this repository: see `tools/art/README.md` to change or redraw them.
 
 | Filename | Used in | Description |
 |---|---|---|
@@ -12,4 +14,4 @@
 | drummer-grid.png | step_7.md | A drum grid with rows for kick, snare and hi-hat and eight columns, some marked x. |
 | the-big-gig-banner.png | step_10.md | Preview of the last project: the whole robot band on stage under spotlights. |
 
-Take screenshots from the live web editor at https://sonic-pi.net/code.html so that button names and layout match what learners see.
+Screenshots were taken from the live web editor at https://sonic-pi.net/code.html in December 2026. If the editor changes, retake them so that button names and layout match what learners see.

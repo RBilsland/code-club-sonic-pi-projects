@@ -32,6 +32,5 @@ Always send learners to a share link, never to plain https://sonic-pi.net/code.h
 - Allow time at the end of the session for performances and two stars and a wish feedback.
 
 ## Before publishing
-- Create the images listed in `en/images/IMAGES-TO-CREATE.md`.
 - Test every step in Chrome, Edge, Firefox and Safari, including on a tablet.
 - Set `listed: true` in `meta.yml` once tested.

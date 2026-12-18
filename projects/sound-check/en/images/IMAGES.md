@@ -1,4 +1,6 @@
-# Images to create
+# Images
+
+All of these images have been created. The drawings and annotated screenshots are made by `tools/art/` in this repository: see `tools/art/README.md` to change or redraw them.
 
 | Filename | Used in | Description |
 |---|---|---|
