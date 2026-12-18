@@ -74,13 +74,13 @@ a.card:hover{border-color:#0faeb0;box-shadow:0 4px 14px rgba(0,0,0,.06)}
 .card h2{margin:12px 0 6px;font-size:1.3rem}.card p{margin:0;color:var(--muted)}
 .stage{display:inline-block;color:#fff;font-size:.8rem;font-weight:600;border-radius:4px;padding:2px 8px}
 .soon{opacity:.6}.status{display:inline-block;margin-top:12px;font-size:.8rem;color:var(--muted);border:1px dashed #b8c0c8;border-radius:4px;padding:1px 8px}
-footer{max-width:1100px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:.9rem}
+footer{max-width:1100px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:.9rem;line-height:1.8}
 footer a{color:#0faeb0}
 </style></head><body>
 <header><div><h1>{{TITLE}}</h1><p>{{DESC}}</p><span class="aud">{{AUDIENCE}}</span></div></header>
 <main><p class="how">Six projects. The first three guide you step by step, the next two let you make your own choices, and the last one is yours to invent.</p>
 <div class="grid">{{CARDS}}</div></main>
-<footer>Made with <a href="https://sonic-pi.net/" target="_blank" rel="noopener">Sonic Pi</a>, the free live coding music instrument. Projects follow the Code Club 3, 2, 1, Make! format.</footer>
+<footer>Made with <a href="https://sonic-pi.net/" target="_blank" rel="noopener">Sonic Pi</a>, the free live coding music instrument. Projects follow the Code Club 3, 2, 1, Make! format.<br>These projects were created by Robert Bilsland in collaboration with Claude, an AI assistant made by <a href="https://www.anthropic.com/" target="_blank" rel="noopener">Anthropic</a>.</footer>
 </body></html>
 """
 
