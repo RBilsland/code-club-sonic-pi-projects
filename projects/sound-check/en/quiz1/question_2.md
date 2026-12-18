@@ -4,7 +4,7 @@ legend: Question 2 of 3
 ---
 What happens when you click on **Run** for this code?
 
-```ruby
+```sonic-pi
 play 60
 play 64
 play 67

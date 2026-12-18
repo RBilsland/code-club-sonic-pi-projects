@@ -27,7 +27,7 @@ Click on the empty line under the comments. Type this line of code:
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 ---
 play 60

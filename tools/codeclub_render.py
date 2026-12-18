@@ -15,6 +15,10 @@ import yaml
 
 
 
+# How each code block language is labelled on the page.
+LANGUAGE_LABELS = {"sonic-pi": "Sonic-Pi"}
+
+
 def split_header(body):
     """Split an optional '---\\nyaml\\n---' header from the start of a block."""
     m = re.match(r"\s*---\n(.*?)\n---\n?(.*)", body, re.S)
@@ -27,6 +31,7 @@ def convert_code(text):
     def repl(m):
         meta, code = split_header(m.group(1))
         lang = meta.get("language", "")
+        lang = LANGUAGE_LABELS.get(lang, lang)
         code = code.strip("\n")
         start = int(meta.get("line_number_start", 1))
         highlights = set()

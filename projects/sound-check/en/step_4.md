@@ -17,7 +17,7 @@ Delete your code. Type in three notes, each on its own line:
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 ---
 play 60
@@ -52,7 +52,7 @@ Add a `sleep` line after each note:
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_highlights: 2, 4
 ---
@@ -79,7 +79,7 @@ Make the robot climb a staircase of five notes. Change your code to this:
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 ---
 play 60

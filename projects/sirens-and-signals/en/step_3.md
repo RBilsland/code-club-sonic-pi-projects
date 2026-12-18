@@ -17,7 +17,7 @@ Add a `sleep` and a second note under `play 60`:
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_number_start: 4
 line_highlights: 5-6
@@ -49,7 +49,7 @@ Change `61` to `60 + 1`:
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_number_start: 4
 line_highlights: 6
@@ -75,7 +75,7 @@ Add two more small steps, so the notes climb up one semitone at a time:
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_number_start: 4
 line_highlights: 7-10

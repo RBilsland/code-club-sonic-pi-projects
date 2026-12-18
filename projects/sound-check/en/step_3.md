@@ -17,7 +17,7 @@ Change `60` to `80`.
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_highlights: 1
 ---
@@ -38,7 +38,7 @@ Now change the number to `40`.
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_highlights: 1
 ---

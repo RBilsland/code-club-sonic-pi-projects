@@ -17,7 +17,7 @@ Delete the code under the comments. Type in this jingle:
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_number_start: 4
 ---
@@ -47,7 +47,7 @@ Change the number in the box. Try `start = 50`, then `start = 70`.
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_number_start: 4
 line_highlights: 4

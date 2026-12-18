@@ -27,7 +27,7 @@ Click on the empty line under the comments. Type this code to check everything w
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_number_start: 4
 ---

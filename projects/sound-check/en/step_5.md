@@ -17,7 +17,7 @@ Make a new line at the end of your code. Type in this note:
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_number_start: 9
 line_highlights: 10-11
@@ -54,7 +54,7 @@ Change the warm-up staircase so it uses note names instead of numbers:
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 ---
 play :C4

@@ -4,7 +4,7 @@ legend: Question 3 of 3
 ---
 How many times does this siren go "nee-naw"?
 
-```ruby
+```sonic-pi
 4.times do
   play 72
   sleep 0.5

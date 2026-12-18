@@ -10,7 +10,7 @@ Your robot singer can do much more. Pick any of these challenges, or invent your
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 ---
 use_synth :prophet

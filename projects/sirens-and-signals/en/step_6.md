@@ -17,7 +17,7 @@ Delete the code under the comments. Make one nee-naw:
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_number_start: 4
 ---
@@ -45,7 +45,7 @@ Put `3.times do` above the notes and `end` below them. Add two spaces at the sta
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_number_start: 4
 line_highlights: 6, 11

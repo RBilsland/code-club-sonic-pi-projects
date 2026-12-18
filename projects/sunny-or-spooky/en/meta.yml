@@ -1,0 +1,34 @@
+---
+title: Sunny or Spooky?
+hero_image: images/banner.png
+description:
+  Build happy and spooky note ladders one step at a time, then use them to make random tunes that always sound good.
+meta_title: Sonic Pi coding projects for kids and teens | Sunny or Spooky?
+meta_description: Learn Sonic Pi with the Raspberry Pi Foundation's coding projects for kids and teens. Build happy and spooky tunes with lists, scales and random choices.
+version: 1
+listed: false
+copyedit: false
+last_tested: "2026-12-18"
+steps:
+  - title: What you will make
+  - title: Get the band ready
+  - title: A list of notes
+    completion:
+      - engaged
+  - title: The sunny ladder
+  - title: The spooky ladder
+  - title: Let Sonic Pi build it
+    completion:
+      - internal
+  - title: Tunes that always sound good
+  - title: Quick quiz
+    knowledge_quiz:
+      path: quiz1
+      version: 1
+      questions: 3
+      passing_score: 3
+    completion:
+      - external
+  - title: Remix it
+    challenge: true
+  - title: What next?

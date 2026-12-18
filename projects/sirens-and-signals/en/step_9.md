@@ -28,7 +28,7 @@ Your band has its sound effects. Pick any of these challenges, or invent your ow
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 ---
 note = 60

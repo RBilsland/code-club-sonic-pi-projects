@@ -17,7 +17,7 @@ Delete your code. Play three Cs, from low to high:
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 ---
 play :C3
@@ -45,7 +45,7 @@ Change the `4`s in your staircase to `5`s. Then try `3`s.
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 ---
 play :C5
@@ -73,7 +73,7 @@ Add these two notes to the end of your code:
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_number_start: 5
 line_highlights: 6-8

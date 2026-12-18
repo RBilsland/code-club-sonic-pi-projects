@@ -17,7 +17,7 @@ Delete the code under the comments. Type in a jump of 12:
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_number_start: 4
 ---

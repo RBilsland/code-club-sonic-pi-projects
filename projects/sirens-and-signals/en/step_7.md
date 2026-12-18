@@ -19,7 +19,7 @@ Under your siren, add a short pause and a level up jingle that jumps up quickly:
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_number_start: 11
 line_highlights: 12-21
@@ -53,7 +53,7 @@ Add a pause and a game over jingle that creeps down in small steps. The last `sl
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_number_start: 21
 line_highlights: 22-32

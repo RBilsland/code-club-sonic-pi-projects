@@ -4,7 +4,7 @@ legend: Question 2 of 3
 ---
 What does the second note sound like?
 
-```ruby
+```sonic-pi
 start = 60
 play start
 sleep 0.5

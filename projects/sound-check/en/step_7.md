@@ -17,7 +17,7 @@ Delete your code. Type in the first line of the song:
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 ---
 play :C4
@@ -63,7 +63,7 @@ title: Show me the code
 
 --- code ---
 ---
-language: ruby
+language: sonic-pi
 line_numbers: true
 line_number_start: 15
 ---
