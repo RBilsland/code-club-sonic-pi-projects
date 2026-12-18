@@ -22,7 +22,6 @@ Project 1 of 6 in the **Start a Band** path: a browser-based Sonic Pi path for C
 
 ## Before publishing
 - The finished example (step 1) and completed project link (step 9) use a Sonic Pi share link. If you change the solution, make a new link with **Save and Share > Copy link** and replace it in both steps.
-- Replace the `TODO` link to the next project in step 10 once it is published.
 - Create the images listed in `en/images/IMAGES-TO-CREATE.md`.
 - Test every step in Chrome, Edge, Firefox and Safari, including on a tablet.
 - Set `listed: true` in `meta.yml` once tested.

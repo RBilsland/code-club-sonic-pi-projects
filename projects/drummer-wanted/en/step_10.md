@@ -6,6 +6,4 @@ In the last project, [The Big Gig](../the-big-gig/index.html), you will bring th
 
 ![A cartoon stage with the robot singer, keyboard player and drummer under bright spotlights.](images/the-big-gig-banner.png){:width="300px"}
 
-<!-- TODO: confirm the link works once The Big Gig is published. -->
-
 If you want to explore more Sonic Pi before then, try the [official Sonic Pi tutorial](https://sonic-pi.net/tutorial.html){:target="_blank"}.

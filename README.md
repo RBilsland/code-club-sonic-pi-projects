@@ -7,11 +7,11 @@ The first path, **Start a Band**, follows the Code Club "3, 2, 1, Make!" structu
 | Stage | Project | Status |
 |---|---|---|
 | Explore 1 | Sound Check | Draft |
-| Explore 2 | Sirens and Signals | Planned |
-| Explore 3 | Sunny or Spooky? | Planned |
-| Design 1 | Keyboard Player | Planned |
-| Design 2 | Drummer Wanted | Planned |
-| Invent | The Big Gig | Planned |
+| Explore 2 | Sirens and Signals | Draft |
+| Explore 3 | Sunny or Spooky? | Draft |
+| Design 1 | Keyboard Player | Draft |
+| Design 2 | Drummer Wanted | Draft |
+| Invent | The Big Gig | Draft |
 
 ## How it works
 
