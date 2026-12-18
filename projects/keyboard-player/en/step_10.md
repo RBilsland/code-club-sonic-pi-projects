@@ -6,6 +6,4 @@ In the next project, [Drummer Wanted](../drummer-wanted/index.html), you will de
 
 ![A cartoon robot drummer behind a drum kit, holding drumsticks in the air.](images/drummer-wanted-banner.png){:width="300px"}
 
-<!-- TODO: confirm the link works once Drummer Wanted is published. -->
-
 If you want to explore more Sonic Pi before then, try the [official Sonic Pi tutorial](https://sonic-pi.net/tutorial.html){:target="_blank"}.

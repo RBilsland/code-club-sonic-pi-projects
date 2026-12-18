@@ -73,9 +73,10 @@ projects:
       - Tempo, measured in beats per minute
       - Note durations (whole, half, quarter and eighth notes)
       - Time signatures, comparing 4/4 and 3/4
-      - Rhythm patterns and the roles of kick, snare and hi-hat
+      - Rhythm patterns, the backbeat and the roles of kick, snare and hi-hat
+      - Common styles (rock, dance, hip hop, waltz); dynamics and 5/4 as extensions
     coding:
-      - Samples, tempo, repeating patterns, live loops
+      - Samples, tempo, live loops, live coding, patterns as strings with if
   - folder: the-big-gig
     title: The Big Gig
     stage: Invent

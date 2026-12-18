@@ -1,0 +1,34 @@
+---
+title: Drummer Wanted
+hero_image: images/banner.png
+description:
+  Give your band a drummer. Keep the beat, choose the speed and design your own drum pattern that plays until you stop it.
+meta_title: Sonic Pi coding projects for kids and teens | Drummer Wanted
+meta_description: Learn Sonic Pi with the Raspberry Pi Foundation's coding projects for kids and teens. Design drum beats with samples, tempo and live loops.
+version: 1
+listed: false
+copyedit: false
+last_tested: "2026-12-18"
+steps:
+  - title: What you will make
+  - title: Get the band ready
+  - title: Meet the drum kit
+    completion:
+      - engaged
+  - title: Keep the beat
+  - title: Drums that never stop
+  - title: Count in threes
+    completion:
+      - internal
+  - title: Design your beat
+  - title: Quick quiz
+    knowledge_quiz:
+      path: quiz1
+      version: 1
+      questions: 3
+      passing_score: 3
+    completion:
+      - external
+  - title: Remix it
+    challenge: true
+  - title: What next?
