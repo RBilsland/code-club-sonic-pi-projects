@@ -1,0 +1,29 @@
+---
+title: Start a Band
+description: Build a band one member at a time and make music with code in Sonic Pi. Free, in your web browser, with nothing to install.
+audience: Code Club, ages 9 to 13
+projects:
+  - folder: sound-check
+    title: Sound Check
+    stage: Explore
+    blurb: Wake up the robot singer with high notes, low notes and its first song.
+  - folder: sirens-and-signals
+    title: Sirens and Signals
+    stage: Explore
+    blurb: Make alarms, sirens and jingles by jumping between notes.
+  - folder: sunny-or-spooky
+    title: Sunny or Spooky?
+    stage: Explore
+    blurb: Give the singer happy tunes and scary tunes.
+  - folder: keyboard-player
+    title: Keyboard Player
+    stage: Design
+    blurb: Add chords under the tune and choose your own order.
+  - folder: drummer-wanted
+    title: Drummer Wanted
+    stage: Design
+    blurb: Design a beat and set the speed for your style.
+  - folder: the-big-gig
+    title: The Big Gig
+    stage: Invent
+    blurb: Put the whole band on stage and change the music live.
