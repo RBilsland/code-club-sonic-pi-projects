@@ -66,12 +66,12 @@ Eight characters with half a beat each make 4 beats: one bar of 4/4. Then the pa
 
 Choose a style card for your band, or invent your own. Change the `use_bpm` number and the three patterns to match.
 
-| Style | use_bpm | Kick | Snare | Hi-hat |
-|---|---|---|---|---|
-| Rock | 100 | `x---x---` | `--x---x-` | `xxxxxxxx` |
-| Dance | 124 | `x-x-x-x-` | `--x---x-` | `-x-x-x-x` |
-| Hip hop | 90 | `x--x-x--` | `--x---x-` | `xxxxxxxx` |
-| Waltz (3/4) | 90 | `x-----` | `------` | `--x-x-` |
+| Style | use_bpm | Hi-hat | Kick | Snare |
+| --- | --- | --- | --- | --- |
+| Rock | 100 | `xxxxxxxx` | `x---x---` | `--x---x-` |
+| Dance | 124 | `-x-x-x-x` | `x-x-x-x-` | `--x---x-` |
+| Hip hop | 90 | `xxxxxxxx` | `x--x-x--` | `--x---x-` |
+| Waltz (3/4) | 90 | `--x-x-` | `x-----` | `------` |
 
 **Tip:** A waltz pattern has 6 characters, because 6 half beats make 3 beats.
 

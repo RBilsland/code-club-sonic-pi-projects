@@ -27,6 +27,47 @@ def split_header(body):
     return {}, body
 
 
+# Sonic Pi editor colours (read from the web editor at sonic-pi.net/code.html).
+SP_KEYWORDS = {"do", "end", "if", "else", "elsif", "unless", "while", "until", "true", "false", "nil",
+               "def", "define", "begin", "rescue", "ensure", "then", "case", "when", "return", "and", "or",
+               "not", "loop", "in", "next", "break"}
+SP_TOKEN = re.compile(
+    r'(?P<comment>#.*$)'
+    r'|(?P<string>"(?:\\.|[^"\\])*"|\'(?:\\.|[^\'\\])*\')'
+    r'|(?P<kwarg>\b[A-Za-z_]\w*:(?!:))'
+    r'|(?P<symbol>(?<![\w:]):[A-Za-z_]\w*[?!]?)'
+    r'|(?P<number>(?<![\w.])\d+(?:\.\d+)?\b)'
+    r'|(?P<word>\b[A-Za-z_]\w*[?!]?)'
+)
+
+
+def highlight_sonic_pi(line):
+    """Return one line of Sonic Pi code as HTML with the editor's colour classes."""
+    out, pos = [], 0
+    for m in SP_TOKEN.finditer(line):
+        out.append(html.escape(line[pos:m.start()]))
+        kind, tok = m.lastgroup, m.group()
+        if kind == "word":
+            out.append(f'<span class="sp-keyword">{tok}</span>' if tok in SP_KEYWORDS else html.escape(tok))
+        else:
+            cls = "symbol" if kind in ("kwarg", "symbol") else kind
+            out.append(f'<span class="sp-{cls}">{html.escape(tok)}</span>')
+        pos = m.end()
+    out.append(html.escape(line[pos:]))
+    return "".join(out)
+
+
+def code_block(code, lang_label="", start=1, highlights=(), numbers=True, colour=True):
+    rows = []
+    for i, line in enumerate(code.split("\n"), start):
+        cls = ' class="hl"' if i in highlights else ""
+        num = f"<i>{i}</i>" if numbers else ""
+        body = highlight_sonic_pi(line) if colour else html.escape(line)
+        rows.append(f'<span{cls}>{num}{body or " "}</span>')
+    label = f'<div class="lang">{html.escape(lang_label)}</div>' if lang_label else ""
+    return f'\n<div class="code{"" if numbers else " nonum"}">{label}<pre>{"".join(rows)}</pre></div>\n'
+
+
 def convert_code(text):
     def repl(m):
         meta, code = split_header(m.group(1))
@@ -41,14 +82,14 @@ def convert_code(text):
                 highlights.update(range(int(a), int(b) + 1))
             elif part:
                 highlights.add(int(part))
-        rows = []
-        for i, line in enumerate(code.split("\n"), start):
-            cls = ' class="hl"' if i in highlights else ""
-            rows.append(f'<span{cls}><i>{i}</i>{html.escape(line) or " "}</span>')
-        label = f'<div class="lang">{html.escape(lang)}</div>' if lang else ""
-        return f'\n<div class="code">{label}<pre>{"".join(rows)}</pre></div>\n'
+        numbers = str(meta.get("line_numbers", True)).lower() != "false"
+        colour = meta.get("language", "") in ("sonic-pi", "ruby")
+        return code_block(code, lang, start, highlights, numbers, colour)
 
-    return re.sub(r"--- code ---\n(.*?)--- /code ---", repl, text, flags=re.S)
+    text = re.sub(r"--- code ---\n(.*?)--- /code ---", repl, text, flags=re.S)
+    # Fenced Sonic Pi code (used in quiz questions) gets the same colours, without line numbers.
+    return re.sub(r"```sonic-pi\n(.*?)\n```",
+                  lambda m: code_block(m.group(1), "", numbers=False), text, flags=re.S)
 
 
 def convert_blocks(text):
@@ -177,12 +218,15 @@ img{max-width:100%;border-radius:6px}
 details.collapse{border:1px solid var(--line);border-radius:6px;margin:12px 0;background:#fafbfc}
 details.collapse summary{cursor:pointer;padding:10px 14px;font-weight:600;color:var(--teal)}
 details.collapse>*:not(summary){margin-left:14px;margin-right:14px}
-.code{margin:12px 0;border-radius:6px;overflow:hidden;border:1px solid #2d333b;background:#22272e}
-.code .lang{font-size:.75rem;color:#adbac7;padding:4px 12px;border-bottom:1px solid #2d333b;background:#1c2128}
-.code pre{margin:0;padding:10px 0;overflow-x:auto;color:#e6edf3;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace}
-.code pre span{display:block;padding:0 12px}.code pre span.hl{background:#3a3f1d}
-.code pre i{display:inline-block;width:2.2em;color:#768390;font-style:normal;user-select:none}
-main>section pre:not(.code pre){background:#22272e;color:#e6edf3;padding:10px 14px;border-radius:6px;overflow-x:auto}main pre code{background:none;padding:0;color:inherit}
+.code{margin:12px 0;border-radius:8px;overflow:hidden;border:1px solid #e3e6ea;background:#fff}
+.code .lang{font-size:.75rem;color:#5f6368;padding:4px 12px;border-bottom:1px solid #e3e6ea;background:#f6f8fa}
+.code pre{margin:0;padding:10px 0;overflow-x:auto;color:#5e5e5e;font:15px/1.7 Hack,"Cascadia Mono","SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+.code pre span{display:block;padding:0 14px}.code pre span.hl{background:#fff4d6;box-shadow:inset 4px 0 0 #ff8c00}
+.code pre span span{display:inline;padding:0;background:none;box-shadow:none}
+.code pre i{display:inline-block;width:2.2em;color:#d3d3d3;font-style:normal;user-select:none}
+.sp-comment{font-style:italic;color:#5e5e5e}.sp-number{color:#0070e0}.sp-symbol{color:#ff1493}
+.sp-keyword{color:#ff8c00}.sp-string{color:#61ce3c}
+main>section pre:not(.code pre){background:#f6f8fa;color:#3c4043;border:1px solid #e3e6ea;padding:10px 14px;border-radius:6px;overflow-x:auto}main pre code{background:none;padding:0;color:inherit}
 code{background:#eef1f4;padding:1px 5px;border-radius:4px;font-size:.92em}
 table{border-collapse:collapse;margin:12px 0}td,th{border:1px solid var(--line);padding:4px 10px}
 .question{border:1px solid var(--line);border-radius:8px;padding:12px 18px;margin:18px 0}
